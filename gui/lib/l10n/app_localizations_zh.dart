@@ -959,12 +959,24 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String batchSavedDetail(String percent, int count) {
-    return '（缩减 $percent）共 $count 个游戏！';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '游戏',
+      one: '游戏',
+    );
+    return '（缩减 $percent）共 $count $_temp0！';
   }
 
   @override
   String batchAllProcessed(int count) {
-    return '全部 $count 个文件处理完成！';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '个文件',
+      one: '个文件',
+    );
+    return '全部 $count $_temp0处理完成！';
   }
 
   @override
@@ -2158,12 +2170,24 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String batchSavedDetail(String percent, int count) {
-    return '（縮減 $percent）共 $count 個遊戲！';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '遊戲',
+      one: '遊戲',
+    );
+    return '（縮減 $percent）共 $count $_temp0！';
   }
 
   @override
   String batchAllProcessed(int count) {
-    return '全部 $count 個檔案處理完成！';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '個檔案',
+      one: '個檔案',
+    );
+    return '全部 $count $_temp0處理完成！';
   }
 
   @override
